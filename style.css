@@ -1,0 +1,178 @@
+*{
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+}
+
+a {
+    text-decoration: none;/*tirar ilha embaixo ou colocar*/
+    color: rgb(239, 239, 231);/*cor*/
+   
+    
+    border: solid 3 px rgb(239, 239, 231);/*ponta da borda*/
+    margin: 10px;/*margem entre os itens*/
+    padding: 15px;/*espaçamento do conteudo para a borda*/
+    background-color: rgb(60, 51, 51) ;/*cor fundo*/
+    border-radius: 10px;/*redondamento da borda*/
+}
+nav {
+    display: flex;/*deixa a caixa flexivel*/
+    flex-direction: row;/*define a direção da se é linha ou coluna*/
+    justify-content: center ;/*define onde vai ficar imagem*/
+    gap: 20px;/*espaçamento entre coisas*/
+    text-align: center;/*onde vai ficar o texto*/
+    color: black;/*cor letra*/
+}
+.recursos-section{
+    border: solid 1px rgb(239, 239, 231);
+    margin: 10px;
+    padding: 15px;
+    background-color: rgb(60, 51, 51) ;
+    border-radius: 10px;
+    color: rgb(239, 239, 231);
+    text-decoration: underline;
+
+}
+.recursos-section h2{
+    border: solid 5px rgb(239, 239, 231);
+    margin: 10px;
+    padding: 15px;
+    background-color: rgb(60, 51, 51) ;
+    border-radius: 10px;
+    width: 200px;
+}
+.recursos{
+    display: flex;
+    border: solid 5px rgb(239, 239, 231);
+    margin: 10px;
+    padding: 15px;
+    background-color: rgb(60, 51, 51) ;
+    border-radius: 10px;
+    justify-content: center;
+    gap: 70px;
+}
+
+.recursos img{
+    
+    border: solid 1px rgb(60, 51, 51);
+    padding: 15px;
+    background-color: rgb(239, 239, 231) ;
+    border-radius: 10px;
+
+}
+.minhafoto{
+    display: flex;
+
+    border: solid 1px rgb(239, 239, 231);
+    margin: 10px;
+    padding: 10px;
+    background-color: rgb(60, 51, 51) ;
+    border-radius: 10px; 
+}
+
+.sectionfoto{
+    display: flex;
+}
+#sobremim{
+    border: solid 1px rgb(239, 239, 231);
+    margin: 10px;
+    padding: 15px;
+    background-color: rgb(60, 51, 51) ;
+    border-radius: 10px; 
+    color: rgb(239, 239, 231);
+   
+}
+#sobremim h2{
+    text-decoration: underline;
+}
+.texto {
+    font-size: 30px;/*tamanho da fonte*/
+    border: solid 5px rgb(239, 239, 231);
+    margin: 10px;
+    padding: 15px;
+    background-color: rgb(60, 51, 51) ;
+    border-radius: 10px;
+    
+}
+.segundaborda{
+    border: solid 1px rgb(239, 239, 231);
+    margin: 10px;
+    border-radius: 10px; 
+    
+}
+.projetosimg{
+    display: flex;
+    justify-content: space-around;
+    border: solid 5px rgb(239, 239, 231);
+    margin: 10px;
+    padding: 15px;
+    background-color: rgb(60, 51, 51) ;
+    border-radius: 10px; 
+    color: rgb(239, 239, 231);
+}
+.projetosimg div{
+    text-align: center;
+    font-size: 30px;
+}
+.projetosimg img{
+    border-radius: 100%;
+}
+.projetostexto{
+    display: flex;
+    justify-content: center;
+    border: solid 1px rgb(239, 239, 231);
+    margin: 10px;
+    padding: 15px;
+    background-color: rgb(60, 51, 51) ;
+    border-radius: 10px; 
+    color: rgb(239, 239, 231);
+    font-size: 50px;
+
+}
+.projetostexto h2{
+    text-decoration: underline;
+}
+.imgg{
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+    border: solid 5px rgb(239, 239, 231);
+    margin: 10px;
+    padding: 15px;
+    background-color: rgb(60, 51, 51) ;
+    border-radius: 10px;
+    
+}
+.contatos{
+    border: solid 1px rgb(239, 239, 231);
+    margin: 10px;
+    padding: 15px;
+    background-color: rgb(60, 51, 51) ;
+    border-radius: 10px; 
+    color: rgb(239, 239, 231);
+    font-size: 20px;
+}
+.contatos h3{
+    border: solid 5px rgb(239, 239, 231);
+    margin: 10px;
+    padding: 15px;
+    background-color: rgb(60, 51, 51) ;
+    border-radius: 10px; 
+    color: rgb(239, 239, 231);
+    font-size: 20px;
+    width: 140px;
+}
+.imgcontato{
+    display: flex;
+    align-items: center;
+    border: solid 5px rgb(239, 239, 231);
+    margin: 10px;
+    padding: 15px;
+    background-color: rgb(60, 51, 51) ;
+    border-radius: 10px;
+    width: 500px;
+}
+footer{
+    background-color: rgb(60, 51, 51);
+    color: rgb(239, 239, 231);
+}
